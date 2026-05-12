@@ -1,0 +1,59 @@
+name: smartcampusmap
+description: A Smart Campus Navigation Flutter project using maps, camera, QR, and ONNX.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.6
+  logging: ^1.2.0
+
+  # Google Maps & Location
+  google_maps_flutter: ^2.5.0
+  google_maps_flutter_web: ^0.5.5
+  geolocator: ^10.0.0
+  permission_handler: ^11.3.0
+
+  # Camera and QR
+  camera: ^0.11.2
+  qr_code_scanner: ^1.0.1
+  qr_flutter: ^4.1.0
+  mobile_scanner: 6.0.11
+
+  # ONNX object detection
+  onnxruntime: ^1.4.1
+  image: ^4.0.17
+
+  # Firebase
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.0
+  firebase_database: ^12.0.0
+  cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.0
+
+  # Local storage
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.1
+
+  # Misc
+  http: ^1.1.0
+  yaml: ^3.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1  # You had ^6.0.0 which doesn't exist — latest is ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/best.onnx
+    - assets/map.geojson
